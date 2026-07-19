@@ -1,0 +1,7 @@
+{hu
+  "name": "GlobeFlix",
+  huescription": "Watch free movies, shows, and live streams worldwide with AI captions and offline viewing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+ii
